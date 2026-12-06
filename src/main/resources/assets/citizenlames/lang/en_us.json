@@ -1,0 +1,19 @@
+{
+  "itemGroup.citizenlames": "Citizen - Legendary Blades",
+  "item.citizenlames.epee_hematomancie": "§4Hematomancy Sword",
+  "item.citizenlames.epee_pyromancie": "§6Pyromancy Sword",
+  "item.citizenlames.epee_luminomancie": "§eLuminomancy Sword",
+  "item.citizenlames.epee_citizen": "§7Citizen Sword",
+  "item.citizenlames.pierre_entretien": "Blacksmith's Whetstone",
+  "entity.citizenlames.lame_mancie": "Mancy Blade",
+  "entity.citizenlames.roche_citizen": "Citizen Rock",
+  "tooltip.citizenlames.hematomancie": "Throws a blade of blood",
+  "tooltip.citizenlames.pyromancie": "Throws a blade of fire",
+  "tooltip.citizenlames.luminomancie": "Fires a ray of light",
+  "tooltip.citizenlames.citizen": "Throws a block of rock",
+  "tooltip.citizenlames.coup_special": "Right click: special strike (%s HP)",
+  "tooltip.citizenlames.legendaire": "Legendary blade: cannot be forged",
+  "tooltip.citizenlames.entretien": "Upkeep: anvil + whetstone (blacksmith)",
+  "tooltip.citizenlames.emoussee": "Blunt! Have a blacksmith maintain it",
+  "message.citizenlames.emoussee": "Your blade is blunt: have a blacksmith maintain it."
+}
