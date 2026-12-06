@@ -1,0 +1,19 @@
+{
+  "itemGroup.citizenlames": "Citizen - Lames légendaires",
+  "item.citizenlames.epee_hematomancie": "§4Épée d'Hématomancie",
+  "item.citizenlames.epee_pyromancie": "§6Épée de Pyromancie",
+  "item.citizenlames.epee_luminomancie": "§eÉpée de Luminomancie",
+  "item.citizenlames.epee_citizen": "§7Épée de Citizen",
+  "item.citizenlames.pierre_entretien": "Pierre d'entretien du forgeron",
+  "entity.citizenlames.lame_mancie": "Lame de mancie",
+  "entity.citizenlames.roche_citizen": "Roche de Citizen",
+  "tooltip.citizenlames.hematomancie": "Projette une lame de sang",
+  "tooltip.citizenlames.pyromancie": "Projette une lame de feu",
+  "tooltip.citizenlames.luminomancie": "Projette un rayon de lumière",
+  "tooltip.citizenlames.citizen": "Projette un bloc de roche",
+  "tooltip.citizenlames.coup_special": "Clic droit : coup spécial (%s PV)",
+  "tooltip.citizenlames.legendaire": "Lame légendaire : impossible à forger",
+  "tooltip.citizenlames.entretien": "Entretien : enclume + pierre d'entretien (forgeron)",
+  "tooltip.citizenlames.emoussee": "Émoussée ! À faire entretenir par un forgeron",
+  "message.citizenlames.emoussee": "Votre lame est émoussée : faites-la entretenir par un forgeron."
+}

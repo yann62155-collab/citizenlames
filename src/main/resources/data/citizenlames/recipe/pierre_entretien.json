@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SIS",
+    "SLS"
+  ],
+  "key": {
+    "S": { "item": "minecraft:smooth_stone" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "L": { "item": "minecraft:leather" }
+  },
+  "result": {
+    "id": "citizenlames:pierre_entretien",
+    "count": 2
+  }
+}

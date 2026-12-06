@@ -1,0 +1,27 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "citizenlames"
+version = "1.0.0"
+displayName = "Citizen Lames"
+authors = "Ishawakiii"
+description = '''
+Quatre lames légendaires du serveur Citizen (Hématomancie, Pyromancie, Luminomancie, Citizen).
+Impossibles à fabriquer : obtenues uniquement par /give. Entretenues par les forgerons.
+'''
+
+[[dependencies.citizenlames]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.215,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.citizenlames]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"

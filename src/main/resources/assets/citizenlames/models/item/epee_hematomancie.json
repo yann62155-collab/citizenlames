@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "citizenlames:item/epee_hematomancie"
+  }
+}
